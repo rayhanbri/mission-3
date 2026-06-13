@@ -1,0 +1,70 @@
+in beekeeeper
+
+1.create database school;
+
+2.drop database school;
+
+
+3.create table students(
+  id serial,
+  name varchar(50),
+  age int,
+  isActive boolean,
+  dop date
+)
+
+4.drop table if exists students;
+
+5.create table students(
+  id serial primary key,
+  username varchar(20) not null,
+  email varchar(40) unique,
+  age smallint check (age >= 18),
+  isActive boolean default true
+)
+
+
+6.create table students(
+  id serial,
+  username varchar(20) not null,
+  email varchar(40) unique,
+  age smallint check (age >= 18),
+  isActive boolean default true,
+  primary key(username,email),
+  unique(username,email)
+)
+
+7.
+CREATE TABLE person (
+  id serial PRIMARY KEY,
+  username varchar(40) UNIQUE,
+  email varchar(50) UNIQUE,
+  age int CHECK (age >= 20),
+  isactive boolean DEFAULT TRUE
+)
+--single row insert 
+insert into
+  person (id, username, email, age, isactive)
+values
+(1,'rayhan','rayhan@gmail.com',21,true)
+
+ -- multirow inset --
+  insert into
+  person (username, email, age, isactive)
+values
+('jamal','jamal@gmail.com',21,true),
+('mal','mal@gmail.com',21,true),
+('dulal','dulal@gmail.com',21,true);
+
+--without column ---
+insert into
+  person 
+values
+(5,'ulal','ulal@gmail.com',21,true)
+
+  
+
+select * from person;
+
+
+

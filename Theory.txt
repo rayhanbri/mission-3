@@ -1,0 +1,18 @@
+1. What is sql ? 
+2.what is declarative language 
+3.categories of sql commands 
+4.what is beekeeeper install it. 
+5.why data type is important in datatable 
+6.postgress data types
+7.different types of integer data in postgress . 
+8.different types of character 
+9.different types of date
+10.get the slides UUID 
+11.what is constarings in postgress.
+12.What is primary key .
+13.Foreign key 
+14.Default
+15.check
+16.single row insert
+17.multirow insert
+18.without column list 
