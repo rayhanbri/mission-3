@@ -1,0 +1,74 @@
+sql commands 
+
+1.what is alter 
+
+create table employe (id serial, name varchar(100), age int)
+alter table employe
+rename to employee
+
+--add a column 
+alter table employee 
+add column email varchar(50)
+
+  --drop a column
+  
+alter table employee 
+drop column email;
+
+--rename column name
+alter table employee
+rename column name to name_later
+
+
+---modifying constraint 
+alter table employe
+alter column name type varchar(100)
+
+--add constraints 
+alter table employe 
+alter column age set not null
+
+--drop not null 
+alter table employe 
+alter column age drop not null
+
+--set default  value
+insert into employe (name,age) values ('rayhan',12)
+insert into employe (name) values ('rayhan')
+
+
+
+alter table employe
+alter column age set default 1
+
+insert into employe (name) values ('bro')
+
+  --remove default value
+alter table employe
+alter column age drop default 
+
+--add table level constraints 
+alter table employe
+add constraint unique_employe_name unique(age)
+
+insert into employe (name,age) values ('bro',1)
+
+  --drop table level constarints 
+  alter table employe
+drop constraint unique_employe_name 
+  
+
+--primary key 
+alter table employe
+add constraint pk_employe_id primary key(id)
+
+
+
+
+
+
+
+
+
+
+
