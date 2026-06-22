@@ -1,0 +1,12 @@
+ --Not
+select frist_name,country from students
+where not country = 'BD' 
+
+
+--built  in function scaler function ? and aggregate function 
+
+--scaler function what is it , concat (), lower()
+  --every characrter big hand
+select upper(Frist_name) from  students
+
+

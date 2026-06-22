@@ -1,0 +1,32 @@
+select * from students
+
+--select students whose frist_name starts with A 
+select * from students 
+where frist_name like 'R%'
+
+
+ --R diye shuru hobe kintu er por  tinta character shuru
+select * from students 
+where frist_name like 'R___'
+
+--select students whose last name is t
+select * from students 
+where frist_name like '%t'
+
+
+--last character t kintu er por aro ekta character thakthe hobe 
+select * from students 
+where frist_name like '%t_'
+
+
+--line is case sensitive but it is not I is case insensitive
+select * from students 
+where email Ilike 'S%'
+
+
+
+
+
+
+
+

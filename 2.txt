@@ -1,0 +1,52 @@
+1.what is select in sql. 
+2.different  caluses. 
+
+-----------
+--using select -- 
+select * from students
+select age from students
+
+
+--
+--column alias -
+select frist_name as "Frist Name",age as "User Age" from students;
+
+--sorting -- 
+select frist_name as "Frist Name",age as "User Age" from students order by age asc
+
+
+
+--distinct  (unique koita course ache)
+select distinct course from students
+
+--select students from BD
+select frist_name,age,course  from students
+where country = 'BD'
+
+--select students from PK or BD 
+select frist_name,country from students
+where country = 'BD' or country =  'PK'
+
+-- get thoe student who get A+ or C and from Bangladesh and PK 
+select frist_name,grade,country from students
+where (grade = 'A+' or grade = 'B') and (country = 'BD' or country = 'PK')
+
+--comparison operator 
+select * from students 
+where age = 24
+
+--get all students without nepar 
+select * from students
+where country <> 'BD'
+--where country != 'BD'
+
+--age between 20 and 25 
+select * from students
+where age between 20 and 22
+
+---instead of or 
+select frist_name as "Name",country from students
+where country in ('PK','IN')
+
+
+
