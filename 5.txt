@@ -1,0 +1,21 @@
+
+--what is aggregate function 
+
+-- it run against the table 
+
+--average 
+select avg(age) from students;
+select max(age) from students;
+select min(age) from students;
+select sum (age) from students;
+select count (age) from students;
+
+--how much row 
+select count (*) from students;
+
+
+
+
+
+
+
