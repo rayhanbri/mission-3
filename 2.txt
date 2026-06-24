@@ -1,0 +1,5 @@
+select * from students limit 5
+select * from students limit 5 offset 2
+
+--pagination 
+select * from students limit 5 offset 2 * 2

@@ -1,0 +1,37 @@
+--update 
+select * from students
+
+  --must be specific otherwise it will edit all row 
+update students set frist_name='rayhan',last_name='x'
+  where student_id = 1
+
+update students set frist_name='rayhan',last_name='x'
+  where student_id in (2,3)
+
+
+
+--Delete 
+--delete be carefull give condition 
+select * from students
+
+delete from students where student_id= 1 
+
+Group by --- 
+
+--group by split apply combiner concept 
+
+select country from students
+group by country
+
+select country,avg(age) from students
+group by country
+
+--counts students by contry 
+select country,count(*) from students
+group by country
+
+--course with more than 54 students 
+select course,count(*) from students group by course having count(*) > 0
+
+--countries where student avg age is more than 21 
+select country,avg(age) from students group by country having avg(age) >= 22

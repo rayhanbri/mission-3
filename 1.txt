@@ -1,0 +1,7 @@
+--operator when we use is operator 
+
+--what is coalesce function 
+select coalesce(null, null , 2,3)
+--  if email value is null it will show not provided 
+select coalesce (email,'not provided') from students
+
