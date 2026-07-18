@@ -1,0 +1,7 @@
+--Deleting Data  Update and delete is a disaster 
+
+SELECT  frist_name,grade
+FROM students;
+
+DELETE FROM students
+WHERE frist_name = 'Mitu';
